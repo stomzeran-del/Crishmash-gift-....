@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#240d1d">
+<title>A Christmas Gift for Payel ❤️</title>
+<style>
+:root{--wine:#6d1839;--deep:#240d1d;--cream:#fff4e5;--gold:#e9c27b;--pink:#f3b9c9;--muted:#e9d8d9}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(circle at 50% 0%,#68213f 0,#240d1d 52%,#160811 100%);color:var(--cream);font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.13;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:35px 35px;z-index:0}
+.snow{position:fixed;inset:0;pointer-events:none;z-index:5;overflow:hidden}
+.flake{position:absolute;top:-20px;color:#fff;opacity:.8;animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+.wrap{width:min(960px,92%);margin:auto;position:relative;z-index:1}
+header{min-height:92vh;display:grid;place-items:center;text-align:center;padding:70px 15px 55px;position:relative}
+.eyebrow{letter-spacing:4px;text-transform:uppercase;color:var(--gold);font:12px Arial,sans-serif}
+h1{font-size:clamp(46px,9vw,88px);line-height:.98;margin:20px 0;color:#fff1df;text-shadow:0 5px 30px #0008}
+.script{font-style:italic;color:var(--pink)}
+.subtitle{font:15px/1.8 Arial,sans-serif;color:var(--muted);max-width:530px;margin:20px auto 28px}
+.btn{border:1px solid var(--gold);background:linear-gradient(135deg,#9b3158,#5d1635);color:#fff8ed;padding:14px 24px;border-radius:999px;font:14px Arial,sans-serif;letter-spacing:.5px;cursor:pointer;box-shadow:0 8px 24px #0005;transition:.25s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 12px 28px #0007}
+section{padding:68px 0}
+.section-tag{text-align:center;color:var(--gold);font:11px Arial,sans-serif;letter-spacing:4px;text-transform:uppercase}
+h2{text-align:center;font-size:clamp(32px,6vw,52px);font-weight:normal;margin:12px 0 14px}
+.intro{text-align:center;color:var(--muted);font:14px/1.8 Arial,sans-serif;max-width:600px;margin:0 auto 34px}
+.divider{width:90px;height:1px;background:var(--gold);margin:28px auto;opacity:.7}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.photo-card{padding:8px;background:#fff1df;border:0;border-radius:5px;cursor:pointer;box-shadow:0 10px 24px #0006;transform:rotate(var(--tilt));transition:.25s;text-align:left}
+.photo-card:nth-child(3n){--tilt:1.8deg}.photo-card:nth-child(3n+1){--tilt:-1.5deg}.photo-card:nth-child(3n+2){--tilt:.4deg}
+.photo-card:hover{transform:translateY(-7px) rotate(0) scale(1.025);z-index:2}
+.photo-card img{width:100%;height:210px;object-fit:cover;display:block;background:#ead7ce}
+.photo-card span{display:block;color:#68233e;font:italic 13px Georgia,serif;padding:10px 3px 4px;text-align:center}
+.letter-shell{max-width:720px;margin:auto;background:linear-gradient(145deg,#fff5e8,#f1d9c7);color:#54233a;padding:clamp(25px,6vw,55px);border-radius:4px;box-shadow:0 20px 55px #0008;position:relative}
+.letter-shell:before{content:"";position:absolute;inset:12px;border:1px solid #c89c80;pointer-events:none}
+.letter-top{text-align:center;color:#a35b68;font-size:26px}
+.letter-content{font-size:18px;line-height:1.9;position:relative;z-index:1}
+.letter-content p{margin:16px 0}
+.sign{font-style:italic;color:#8d3657;text-align:right;font-size:22px;margin-top:25px}
+.closed-letter{max-width:520px;margin:auto;text-align:center}
+.envelope{margin:28px auto;width:min(340px,85vw);height:205px;background:linear-gradient(135deg,#f7d9bf,#d99e9d);position:relative;border-radius:8px;box-shadow:0 15px 35px #0007;cursor:pointer;display:grid;place-items:center;color:#6d1839;overflow:hidden}
+.envelope:before{content:"";position:absolute;inset:0;background:linear-gradient(145deg,transparent 49%,#c77e83 50%) left/50% 100% no-repeat,linear-gradient(215deg,transparent 49%,#e8b4a6 50%) right/50% 100% no-repeat}
+.envelope .seal{position:relative;z-index:1;width:54px;height:54px;border-radius:50%;background:#8c254a;color:#fff;display:grid;place-items:center;font-size:24px;box-shadow:0 4px 12px #71304c}
+#letter{display:none;margin-top:24px}#letter.open{display:block;animation:rise .7s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+.gift-area{text-align:center}
+.gift-box{width:190px;height:160px;margin:38px auto 24px;position:relative;cursor:pointer;filter:drop-shadow(0 15px 15px #0007);transition:.3s}
+.gift-box:hover{transform:translateY(-6px) rotate(-2deg)}
+.gift-base{position:absolute;bottom:0;left:15px;width:160px;height:115px;background:linear-gradient(90deg,#8c1d45,#bd3d62,#8c1d45);border:2px solid #e7bb72}
+.gift-lid{position:absolute;top:27px;left:4px;width:182px;height:36px;background:linear-gradient(90deg,#a52b52,#d14c70,#9a2148);border:2px solid #e7bb72;z-index:2}
+.gift-ribbon-v{position:absolute;top:27px;bottom:0;left:82px;width:27px;background:#e8c477;z-index:3}
+.gift-ribbon-h{position:absolute;top:0;left:65px;width:65px;height:30px;border:7px solid #e8c477;border-radius:50% 50% 0 50%;transform:rotate(-20deg)}
+.gift-ribbon-h:after{content:"";position:absolute;left:35px;top:-7px;width:65px;height:30px;border:7px solid #e8c477;border-radius:50% 50% 50% 0;transform:rotate(40deg)}
+.gift-message{display:none;max-width:650px;margin:25px auto;background:#fff0df;color:#5b263d;padding:28px;border-radius:8px;line-height:1.8;animation:rise .6s ease both}
+.gift-message.show{display:block}
+.reasons{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}
+.reason{border:1px solid #8c5364;background:#ffffff0b;padding:22px 14px;text-align:center;border-radius:8px;line-height:1.7;color:#f4e2df}
+.reason b{display:block;color:var(--gold);font-size:23px;margin-bottom:8px}
+footer{text-align:center;padding:50px 15px 70px;color:#e9c8cf;font-size:14px;line-height:1.8}
+footer strong{display:block;font-size:32px;color:#fff0df;font-weight:normal;margin:10px}
+.lightbox{display:none;position:fixed;inset:0;background:#10060deF;z-index:20;align-items:center;justify-content:center;padding:20px}
+.lightbox.show{display:flex}.lightbox img{max-width:95vw;max-height:85vh;object-fit:contain;border:8px solid #fff1df;box-shadow:0 20px 50px #000}
+.close{position:absolute;top:20px;right:22px;font:28px Arial;color:white;background:none;border:0;cursor:pointer}
+@media(max-width:700px){.gallery{grid-template-columns:repeat(2,1fr);gap:12px}.photo-card img{height:190px}.reasons{grid-template-columns:1fr}header{min-height:85vh}.letter-content{font-size:16px}}
+@media(max-width:370px){.photo-card img{height:155px}}
+</style>
+</head>
+<body>
+<div class="snow" id="snow"></div>
+<div class="wrap">
+<header>
+  <div>
+    <div class="eyebrow">A little Christmas surprise · 2026</div>
+    <h1>For <span class="script">Payel</span><br>with love ♡</h1>
+    <p class="subtitle">A small corner of the internet, made just for you. A few memories, a letter from the heart, and one little gift waiting to be opened.</p>
+    <button class="btn" onclick="document.querySelector('#memories').scrollIntoView({behavior:'smooth'})">Open your Christmas gift ↓</button>
+    <div class="divider"></div>
+    <div style="font-size:30px">🎄 ✨ 🎁</div>
+  </div>
+</header>
+
+<section id="memories">
+  <div class="section-tag">Chapter one</div>
+  <h2>Our little <span class="script">memories</span></h2>
+  <p class="intro">A collection of your real photos. No AI-made faces, no made-up moments, just the pictures you shared. Tap any photo to see it bigger. ❤️</p>
+  <div class="gallery"><button class="photo-card" type="button" data-full="assets/memory-1.jpg" aria-label="Open memory photo">
+      <img src="assets/memory-1.jpg" alt="A little moment to keep" loading="lazy">
+      <span>A little moment to keep</span>
+    </button>
+<button class="photo-card" type="button" data-full="assets/memory-2.jpg" aria-label="Open memory photo">
+      <img src="assets/memory-2.jpg" alt="A favourite kind of smile" loading="lazy">
+      <span>A favourite kind of smile</span>
+    </button>
+<button class="photo-card" type="button" data-full="assets/memory-3.jpg" aria-label="Open memory photo">
+      <img src="assets/memory-3.jpg" alt="A day in full colour" loading="lazy">
+      <span>A day in full colour</span>
+    </button>
+<button class="photo-card" type="button" data-full="assets/memory-4.jpg" aria-label="Open memory photo">
+      <img src="assets/memory-4.jpg" alt="A quiet little moment" loading="lazy">
+      <span>A quiet little moment</span>
+    </button>
+<button class="photo-card" type="button" data-full="assets/memory-5.jpg" aria-label="Open memory photo">
+      <img src="assets/memory-5.jpg" alt="A mirror full of memories" loading="lazy">
+      <span>A mirror full of memories</span>
+    </button>
+<button class="photo-card" type="button" data-full="assets/memory-6.jpg" aria-label="Open memory photo">
+      <img src="assets/memory-6.jpg" alt="A memory worth framing" loading="lazy">
+      <span>A memory worth framing</span>
+    </button>
+<button class="photo-card" type="button" data-full="assets/memory-7.jpg" aria-label="Open memory photo">
+      <img src="assets/memory-7.jpg" alt="A festive little memory" loading="lazy">
+      <span>A festive little memory</span>
+    </button>
+<button class="photo-card" type="button" data-full="assets/memory-8.jpg" aria-label="Open memory photo">
+      <img src="assets/memory-8.jpg" alt="Just being you" loading="lazy">
+      <span>Just being you</span>
+    </button></div>
+</section>
+
+<section id="letter-section">
+  <div class="section-tag">Chapter two</div>
+  <h2>A letter <span class="script">for you</span></h2>
+  <p class="intro">There are some things that deserve more than a quick message.</p>
+  <div class="closed-letter">
+    <div class="envelope" role="button" tabindex="0" aria-label="Open the letter" onclick="openLetter()" onkeydown="if(event.key==='Enter'||event.key===' ')openLetter()">
+      <div class="seal">♥</div>
+    </div>
+    <button class="btn" onclick="openLetter()">Open your letter 💌</button>
+  </div>
+  <div id="letter">
+    <div class="letter-shell">
+      <div class="letter-top">❦ &nbsp; To Payel &nbsp; ❦</div>
+      <div class="letter-content">
+        <p>Dear Payel,</p>
+        <p>Merry Christmas! ❤️</p>
+        <p>I wanted to make something that feels a little more personal than an ordinary gift. So I collected these photos and made this tiny page just for you.</p>
+        <p>I hope these pictures remind you to keep the little moments close, to keep smiling in your own way, and to never forget how much happiness you bring to the people around you.</p>
+        <p>You deserve kindness, peaceful days, big dreams, and all the lovely little surprises life can bring. Thank you for being you.</p>
+        <p>May this Christmas leave you with warm memories, and may the coming year bring you many reasons to smile.</p>
+        <p class="sign">With lots of love,<br>Someone who cares about you ♡</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="gift-section">
+  <div class="section-tag">Chapter three</div>
+  <h2>One last <span class="script">surprise</span></h2>
+  <p class="intro">This little present is waiting patiently. Tap the box to unwrap it. 🎀</p>
+  <div class="gift-area">
+    <div class="gift-box" role="button" tabindex="0" aria-label="Unwrap the gift" onclick="openGift()" onkeydown="if(event.key==='Enter'||event.key===' ')openGift()">
+      <div class="gift-lid"></div><div class="gift-base"></div><div class="gift-ribbon-v"></div><div class="gift-ribbon-h"></div>
+    </div>
+    <button class="btn" onclick="openGift()">Unwrap your gift 🎁</button>
+    <div class="gift-message" id="giftMessage">
+      <div style="font-size:46px">💐 ✨ 💝</div>
+      <h2 style="color:#8b3152;margin:10px 0">A little box of wishes</h2>
+      <p>Inside this gift: a bouquet that never fades, a pocketful of happy moments, and a wish that your days stay bright.</p>
+      <p><b>Gift voucher:</b> One big smile, whenever you need one. No expiry date. ♡</p>
+      <div style="font-size:34px">🌷 🌹 🌷</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="section-tag">A few little wishes</div>
+  <h2>For your <span class="script">days ahead</span></h2>
+  <div class="reasons">
+    <div class="reason"><b>✧</b>More reasons to smile</div>
+    <div class="reason"><b>♡</b>Dreams that come true</div>
+    <div class="reason"><b>❄</b>Beautiful memories to keep</div>
+  </div>
+</section>
+<footer>
+  <div>Made especially for you</div>
+  <strong>Merry Christmas, Payel! ❤️</strong>
+  May your world always have a little magic in it.
+  <div style="font-size:25px;margin-top:18px">🎄 ✨ 🎁</div>
+</footer>
+</div>
+
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+  <button class="close" aria-label="Close">×</button>
+  <img id="lightboxImg" src="" alt="Memory photo">
+</div>
+<script>
+function openLetter(){document.getElementById('letter').classList.add('open');document.getElementById('letter').scrollIntoView({behavior:'smooth',block:'center'})}
+function openGift(){const el=document.getElementById('giftMessage');el.classList.add('show');el.scrollIntoView({behavior:'smooth',block:'center'});}
+document.querySelectorAll('.photo-card').forEach(card=>card.addEventListener('click',()=>{document.getElementById('lightboxImg').src=card.dataset.full;document.getElementById('lightbox').classList.add('show')}));
+function closeLightbox(){document.getElementById('lightbox').classList.remove('show')}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeLightbox()});
+const snow=document.getElementById('snow');
+for(let i=0;i<35;i++){const f=document.createElement('span');f.className='flake';f.textContent=['❄','✦','·'][i%3];f.style.left=Math.random()*100+'%';f.style.animationDuration=(7+Math.random()*12)+'s';f.style.animationDelay=(-Math.random()*15)+'s';f.style.fontSize=(9+Math.random()*12)+'px';snow.appendChild(f)}
+</script>
+</body>
+</html>
